@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1640px; height:624px; overflow:hidden; background:#0e1233;
+    font-family:'Sukhumvit Set','Thonburi','Noto Sans Thai',sans-serif; }
+  .bg { position:absolute; inset:0;
+    background:linear-gradient(120deg, #131740 0%, #1b2054 40%, #232a68 75%, #1b2054 100%); overflow:hidden; }
+  .star { position:absolute; background:#ffe9b8; border-radius:50%; opacity:.8; }
+  .moon { position:absolute; top:90px; right:280px; width:150px; height:150px; border-radius:50%;
+    background:#ffe9b8; box-shadow:inset -36px 12px 0 0 rgba(240,200,120,.45), 0 0 90px 24px rgba(255,233,184,.3); }
+  .ring { position:absolute; top:70px; right:255px; width:190px; height:190px; border-radius:50%;
+    border:3px dashed rgba(255,233,184,.4); }
+  .book-wrap { position:absolute; left:120px; top:120px; width:420px; height:280px; }
+  .title { position:absolute; left:600px; top:170px; font-size:104px; font-weight:800;
+    color:#fff7e6; letter-spacing:2px; text-shadow:0 6px 24px rgba(0,0,0,.4); }
+  .tagline { position:absolute; left:606px; top:330px; font-size:42px; font-weight:600;
+    color:#f5b942; letter-spacing:3px; }
+  .sched { position:absolute; left:608px; top:412px; font-size:30px; font-weight:400;
+    color:#b8c0e8; }
+  .dots-row { position:absolute; left:610px; top:492px; color:#ffe9b8; font-size:30px; letter-spacing:22px; opacity:.7; }
+</style></head><body>
+<div class="bg">
+  <div class="star" style="top:80px;left:560px;width:10px;height:10px;"></div>
+  <div class="star" style="top:200px;left:520px;width:8px;height:8px;"></div>
+  <div class="star" style="top:520px;left:420px;width:9px;height:9px;"></div>
+  <div class="star" style="top:90px;left:960px;width:9px;height:9px;"></div>
+  <div class="star" style="top:170px;right:180px;width:10px;height:10px;"></div>
+  <div class="star" style="top:420px;right:120px;width:12px;height:12px;"></div>
+  <div class="star" style="top:540px;right:420px;width:9px;height:9px;"></div>
+  <div class="star" style="top:60px;left:1420px;width:8px;height:8px;"></div>
+  <div class="star" style="top:300px;left:1500px;width:8px;height:8px;"></div>
+  <div class="moon"></div>
+  <div class="ring"></div>
+  <div class="book-wrap">
+    <svg width="420" height="280" viewBox="0 0 560 360">
+      <path d="M280 110 C 230 60, 120 60, 60 90 L 60 280 C 120 250, 230 250, 280 300 Z" fill="#fff7e6"/>
+      <path d="M280 110 C 330 60, 440 60, 500 90 L 500 280 C 440 250, 330 250, 280 300 Z" fill="#f3e6c8"/>
+      <path d="M280 110 L 280 300" stroke="#1b2054" stroke-width="10" stroke-linecap="round"/>
+      <path d="M95 128 C 145 111, 215 111, 258 135" stroke="#c9bfa4" stroke-width="9" fill="none" stroke-linecap="round"/>
+      <path d="M95 168 C 145 151, 215 151, 258 175" stroke="#c9bfa4" stroke-width="9" fill="none" stroke-linecap="round"/>
+      <path d="M95 208 C 145 191, 215 191, 258 215" stroke="#c9bfa4" stroke-width="9" fill="none" stroke-linecap="round"/>
+      <path d="M465 128 C 415 111, 345 111, 302 135" stroke="#d8cba9" stroke-width="9" fill="none" stroke-linecap="round"/>
+      <path d="M465 168 C 415 151, 345 151, 302 175" stroke="#d8cba9" stroke-width="9" fill="none" stroke-linecap="round"/>
+      <path d="M465 208 C 415 191, 345 191, 302 215" stroke="#d8cba9" stroke-width="9" fill="none" stroke-linecap="round"/>
+    </svg>
+  </div>
+  <div class="title">ชาวเน็ตเล่าให้ฟัง</div>
+  <div class="tagline">เรื่องเล่าจากชาวเน็ต ทุกคืน 🌙</div>
+  <div class="sched">เรื่องใหม่ทุกวัน — 12:00 และ 20:00 น.</div>
+  <div class="dots-row">• • •</div>
+</div>
+</body></html>
