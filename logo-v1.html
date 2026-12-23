@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1024px; height:1024px; overflow:hidden; background:#0e1233;
+    font-family:'Sukhumvit Set','Thonburi','Noto Sans Thai',sans-serif; }
+  .circle { position:absolute; inset:32px; border-radius:50%;
+    background:radial-gradient(circle at 35% 30%, #2b3272 0%, #1b2054 45%, #131740 100%);
+    box-shadow:0 0 0 20px #f5b942, 0 0 0 26px #12163a; overflow:hidden; }
+  .star { position:absolute; background:#ffe9b8; border-radius:50%; opacity:.85; }
+  .moon { position:absolute; top:120px; right:150px; width:110px; height:110px;
+    border-radius:50%; background:#ffe9b8;
+    box-shadow:inset -26px 8px 0 0 rgba(240,200,120,.45), 0 0 60px 18px rgba(255,233,184,.35); }
+  .book-wrap { position:absolute; top:190px; left:50%; transform:translateX(-50%); width:560px; height:360px; }
+  .bubble { position:absolute; top:120px; left:50%; transform:translateX(-50%);
+    background:#fff7e6; border-radius:40px; padding:26px 44px; display:flex; gap:16px; align-items:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.35); }
+  .bubble:after { content:''; position:absolute; bottom:-26px; left:calc(50% - 18px);
+    border:18px solid transparent; border-top-color:#fff7e6; }
+  .dot { width:22px; height:22px; border-radius:50%; background:#1b2054; }
+  .title { position:absolute; top:610px; width:100%; text-align:center;
+    font-size:118px; font-weight:800; color:#fff7e6; letter-spacing:2px;
+    text-shadow:0 6px 24px rgba(0,0,0,.45); }
+  .tagline { position:absolute; top:790px; width:100%; text-align:center;
+    font-size:44px; font-weight:600; color:#f5b942; letter-spacing:6px; }
+  .dots-row { position:absolute; top:880px; width:100%; text-align:center; color:#ffe9b8; font-size:34px; letter-spacing:18px; opacity:.7; }
+</style></head><body>
+<div class="circle">
+  <div class="star" style="top:170px;left:180px;width:10px;height:10px;"></div>
+  <div class="star" style="top:260px;left:120px;width:7px;height:7px;"></div>
+  <div class="star" style="top:150px;left:420px;width:8px;height:8px;"></div>
+  <div class="star" style="top:330px;left:80px;width:9px;height:9px;"></div>
+  <div class="star" style="top:210px;right:120px;width:12px;height:12px;"></div>
+  <div class="star" style="top:430px;right:90px;width:7px;height:7px;"></div>
+  <div class="star" style="top:520px;left:150px;width:8px;height:8px;"></div>
+  <div class="moon"></div>
+  <div class="book-wrap">
+    <div class="bubble"><div class="dot"></div><div class="dot"></div><div class="dot"></div></div>
+    <svg width="560" height="300" viewBox="0 0 560 300" style="position:absolute;top:130px;left:0;">
+      <!-- open book -->
+      <path d="M280 90 C 230 40, 120 40, 60 70 L 60 250 C 120 220, 230 220, 280 270 Z" fill="#fff7e6"/>
+      <path d="M280 90 C 330 40, 440 40, 500 70 L 500 250 C 440 220, 330 220, 280 270 Z" fill="#f3e6c8"/>
+      <path d="M280 90 L 280 270" stroke="#1b2054" stroke-width="10" stroke-linecap="round"/>
+      <path d="M90 105 C 140 88, 210 88, 255 112" stroke="#c9bfa4" stroke-width="9" fill="none" stroke-linecap="round"/>
+      <path d="M90 145 C 140 128, 210 128, 255 152" stroke="#c9bfa4" stroke-width="9" fill="none" stroke-linecap="round"/>
+      <path d="M90 185 C 140 168, 210 168, 255 192" stroke="#c9bfa4" stroke-width="9" fill="none" stroke-linecap="round"/>
+      <path d="M470 105 C 420 88, 350 88, 305 112" stroke="#d8cba9" stroke-width="9" fill="none" stroke-linecap="round"/>
+      <path d="M470 145 C 420 128, 350 128, 305 152" stroke="#d8cba9" stroke-width="9" fill="none" stroke-linecap="round"/>
+      <path d="M470 185 C 420 168, 350 168, 305 192" stroke="#d8cba9" stroke-width="9" fill="none" stroke-linecap="round"/>
+    </svg>
+  </div>
+  <div class="title">ชาวเน็ตเล่าให้ฟัง</div>
+  <div class="tagline">เรื่องเล่าจากชาวเน็ต ทุกคืน</div>
+  <div class="dots-row">• • •</div>
+</div>
+</body></html>
